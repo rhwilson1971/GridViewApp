@@ -19,6 +19,15 @@
         android:id="@+id/bookFragment"
         android:name="com.orizen.gridviewapp.ui.BookFragment"
         android:label="Book Detail"
-        tools:layout="@layout/fragment_book" />
+        tools:layout="@layout/fragment_book">
+        <argument
+            android:name="bookTitle"
+            app:argType="string"
+            android:defaultValue="" />
+        <argument
+            android:name="authorName"
+            app:argType="string"
+            android:defaultValue="" />
+    </fragment>
 
 </navigation>

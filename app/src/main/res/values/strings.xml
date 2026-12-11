@@ -3,6 +3,4 @@
     <string name="author_hint_text">Charles Dickens</string>
     <string name="title_hint_text">A Tale of Two Cities</string>
     <string name="save_button_text">Save</string>
-    <!-- TODO: Remove or change this placeholder text -->
-    <string name="hello_blank_fragment">Hello blank fragment</string>
 </resources>
